@@ -2,47 +2,14 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Simple Registration Form</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background: #f4f4f4;
-        }
-        .form-container {
-            width: 350px;
-            margin: 40px auto;
-            padding: 20px;
-            background: #ffffff;
-            border-radius: 6px;
-            box-shadow: 0 0 10px rgba(0,0,0,0.1);
-        }
-        label {
-            display: block;
-            margin-top: 12px;
-            font-weight: bold;
-        }
-        input, select, textarea, button {
-            width: 100%;
-            padding: 8px;
-            margin-top: 6px;
-        }
-        button {
-            margin-top: 15px;
-            background: #007bff;
-            color: white;
-            border: none;
-            cursor: pointer;
-            border-radius: 4px;
-        }
-        button:hover {
-            background: #0056b3;
-        }
-    </style>
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <div class="form-container">
     <h2>Registration Form</h2>
+
     <form action="#" method="post">
         
         <label for="name">Full Name</label>
@@ -65,7 +32,7 @@
         <label for="message">About You</label>
         <textarea id="message" name="message" rows="4"></textarea>
 
-        <label>
+        <label class="checkbox">
             <input type="checkbox" required>
             I agree to the terms and conditions
         </label>
